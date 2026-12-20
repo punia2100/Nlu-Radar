@@ -4660,8 +4660,7 @@
    "ok": true
   },
   "GNLU Gandhinagar and Silvassa": {
-   "ok": false,
-   "err": "The read operation timed out"
+   "ok": true
   },
   "RMLNLU Lucknow": {
    "ok": false,
