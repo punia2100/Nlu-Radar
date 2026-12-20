@@ -4651,7 +4651,8 @@
    "ok": true
   },
   "WBNUJS Kolkata": {
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 500: Internal Server Error"
   },
   "NLU Jodhpur": {
    "ok": true
@@ -4660,8 +4661,7 @@
    "ok": true
   },
   "GNLU Gandhinagar and Silvassa": {
-   "ok": false,
-   "err": "The read operation timed out"
+   "ok": true
   },
   "RMLNLU Lucknow": {
    "ok": false,
@@ -4687,7 +4687,8 @@
    "ok": true
   },
   "DSNLU Visakhapatnam": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error timed out>"
   },
   "TNNLU Tiruchirappalli": {
    "ok": true
