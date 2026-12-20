@@ -4505,7 +4505,8 @@
    "ok": true
   },
   "HPNLU Shimla": {
-   "ok": true
+   "ok": false,
+   "err": "The read operation timed out"
   },
   "MPDNLU Jabalpur": {
    "ok": true
