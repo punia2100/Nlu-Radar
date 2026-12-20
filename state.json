@@ -4498,7 +4498,8 @@
    "ok": true
   },
   "MNLU Mumbai": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "MNLU Nagpur": {
    "ok": true
@@ -4510,7 +4511,8 @@
    "ok": true
   },
   "MPDNLU Jabalpur": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "DBRANLU Sonipat": {
    "ok": true
