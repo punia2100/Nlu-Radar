@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """NLU Radar: checks NLU websites for new links, flags admission / vacant-seat
 notices, alerts on Telegram, and rebuilds site/index.html (one combined feed)."""
-import json, os, re, ssl, sys, urllib.error, urllib.parse, urllib.request
+import json, os, re, ssl, sys, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -17,19 +17,19 @@ SOURCES = [
     ("NLU Jodhpur", "http://www.nlujodhpur.ac.in/"),
     ("HNLU Raipur", "https://www.hnlu.ac.in/"),
     ("GNLU Gandhinagar and Silvassa", "https://www.gnlu.ac.in/"),
-    ("RMLNLU Lucknow", "http://www.rmlnlu.ac.in/"),
+    ("RMLNLU Lucknow", "https://www.rmlnlu.ac.in/"),
     ("RGNUL Patiala", "https://www.rgnul.ac.in/"),
     ("CNLU Patna", "http://www.cnlu.ac.in/"),
-    ("NUALS Kochi", "http://www.nuals.ac.in/"),
+    ("NUALS Kochi", "https://www.nuals.ac.in/"),
     ("NLU Odisha", "http://www.nluo.ac.in/"),
     ("NUSRL Ranchi", "http://www.nusrlranchi.ac.in/"),
-    ("NLUJA Assam", "http://www.nluassam.ac.in/"),
+    ("NLUJA Assam", "https://www.nluassam.ac.in/"),
     ("DSNLU Visakhapatnam", "https://dsnlu.ac.in/"),
     ("TNNLU Tiruchirappalli", "https://tnnlu.ac.in/"),
     ("MNLU Mumbai", "https://mnlumumbai.edu.in/"),
     ("MNLU Nagpur", "http://www.nlunagpur.ac.in/"),
     ("MNLU Chh. Sambhajinagar", "https://www.mnlua.ac.in/"),
-    ("HPNLU Shimla", "http://www.hpnlu.ac.in/"),
+    ("HPNLU Shimla", "https://www.hpnlu.ac.in/"),
     ("MPDNLU Jabalpur", "https://www.mpdnlu.ac.in/"),
     ("DBRANLU Sonipat", "https://www.dbranlu.ac.in/"),
     ("NLU Tripura", "https://nlutripura.ac.in/"),
@@ -42,19 +42,31 @@ ALWAYS_HOT = {"Consortium of NLUs (CLAT)"}  # every new link here triggers an al
 HOT = re.compile(
     r"admission|vacan|seat|counsel+ing|spot round|wait[- ]?list|merit list|allot|"
     r"supernumerary|\bNRI\b|\bCLAT\b|\bAILET\b|last date|refund|withdraw", re.I)
-UA = {"User-Agent": "Mozilla/5.0 (compatible; NLURadar/1.0)"}
+UA = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-IN,en;q=0.9",
+}
 
 
 def fetch(url):
-    for ctx in (None, ssl._create_unverified_context()):  # retry once if a site's certificate is broken
-        try:
-            req = urllib.request.Request(url, headers=UA)
-            with urllib.request.urlopen(req, timeout=25, context=ctx) as r:
-                return r.read().decode("utf-8", "replace")
-        except urllib.error.URLError as e:
-            if not isinstance(e.reason, ssl.SSLError):
-                raise
-    raise RuntimeError("SSL error")
+    last_err = None
+    for attempt in range(2):
+        for ctx in (None, ssl._create_unverified_context()):
+            try:
+                req = urllib.request.Request(url, headers=UA)
+                with urllib.request.urlopen(req, timeout=40, context=ctx) as r:
+                    return r.read().decode("utf-8", "replace")
+            except urllib.error.URLError as e:
+                last_err = e
+                if not isinstance(e.reason, ssl.SSLError):
+                    break
+            except Exception as e:
+                last_err = e
+                break
+        if attempt == 0:
+            time.sleep(2)
+    raise last_err or RuntimeError("Fetch failed")
 
 
 class Links(HTMLParser):
