@@ -4660,7 +4660,8 @@
    "ok": true
   },
   "GNLU Gandhinagar and Silvassa": {
-   "ok": true
+   "ok": false,
+   "err": "The read operation timed out"
   },
   "RMLNLU Lucknow": {
    "ok": false,
@@ -4701,8 +4702,7 @@
    "ok": true
   },
   "HPNLU Shimla": {
-   "ok": false,
-   "err": "The read operation timed out"
+   "ok": true
   },
   "MPDNLU Jabalpur": {
    "ok": true
