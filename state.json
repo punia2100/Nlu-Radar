@@ -4457,12 +4457,10 @@
    "ok": true
   },
   "NLU Jodhpur": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "HNLU Raipur": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "GNLU Gandhinagar and Silvassa": {
    "ok": false,
@@ -4519,8 +4517,7 @@
    "ok": true
   },
   "RPNLU Prayagraj": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "IIULER Goa": {
    "ok": false,
