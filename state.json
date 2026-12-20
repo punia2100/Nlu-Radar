@@ -4661,7 +4661,8 @@
    "ok": true
   },
   "GNLU Gandhinagar and Silvassa": {
-   "ok": true
+   "ok": false,
+   "err": "The read operation timed out"
   },
   "RMLNLU Lucknow": {
    "ok": false,
@@ -4687,8 +4688,7 @@
    "ok": true
   },
   "DSNLU Visakhapatnam": {
-   "ok": false,
-   "err": "<urlopen error timed out>"
+   "ok": true
   },
   "TNNLU Tiruchirappalli": {
    "ok": true
