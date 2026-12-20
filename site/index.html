@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>NLU Radar</title>
+<style>
+:root{--bg:#f7f8f6;--fg:#17201b;--mut:#5d6a62;--ln:#d9dfd9;--acc:#0a6a4b;--tint:#e4f2ec}
+@media(prefers-color-scheme:dark){:root{--bg:#101614;--fg:#e4ebe6;--mut:#92a097;--ln:#26312b;--acc:#62d4a4;--tint:#16282a}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:42rem;padding:1.25rem 1rem 3rem;background:var(--bg);color:var(--fg);font:1rem/1.5 system-ui,sans-serif}
+h1{font-size:1.5rem;margin:0 0 .25rem}
+p,label,summary{color:var(--mut)}
+ul{list-style:none;padding:0;margin:1rem 0}
+li{padding:.75rem 0 .75rem .75rem;border-bottom:1px solid var(--ln)}
+li.hot{border-left:3px solid var(--acc);background:var(--tint)}
+a{color:var(--fg);overflow-wrap:anywhere}
+small{display:flex;justify-content:space-between;gap:1rem;color:var(--mut)}
+</style>
+<h1>NLU Radar</h1>
+<p>New notices from every NLU website, newest first.</p>
+<label><input type="checkbox" id="hot" checked> Only admission, seat and counselling notices</label>
+<ul id="list"></ul>
+<details><summary id="sum"></summary><ul id="sites"></ul></details>
+<script>
+const D={"feed": [], "sites": [{"name": "Consortium of NLUs (CLAT)", "url": "https://consortiumofnlus.ac.in/", "ok": true}, {"name": "NLSIU Bengaluru", "url": "https://www.nls.ac.in/", "ok": true}, {"name": "NALSAR Hyderabad", "url": "https://www.nalsar.ac.in/", "ok": true}, {"name": "NLIU Bhopal", "url": "https://www.nliu.ac.in/", "ok": true}, {"name": "WBNUJS Kolkata", "url": "http://www.nujs.edu/", "ok": true}, {"name": "NLU Jodhpur", "url": "http://www.nlujodhpur.ac.in/", "ok": true}, {"name": "HNLU Raipur", "url": "https://www.hnlu.ac.in/", "ok": true}, {"name": "GNLU Gandhinagar and Silvassa", "url": "https://www.gnlu.ac.in/", "ok": false, "err": "The read operation timed out"}, {"name": "RMLNLU Lucknow", "url": "http://www.rmlnlu.ac.in/", "ok": false, "err": "<urlopen error timed out>"}, {"name": "RGNUL Patiala", "url": "https://www.rgnul.ac.in/", "ok": true}, {"name": "CNLU Patna", "url": "http://www.cnlu.ac.in/", "ok": true}, {"name": "NUALS Kochi", "url": "http://www.nuals.ac.in/", "ok": false, "err": "HTTP Error 403: Forbidden"}, {"name": "NLU Odisha", "url": "http://www.nluo.ac.in/", "ok": true}, {"name": "NUSRL Ranchi", "url": "http://www.nusrlranchi.ac.in/", "ok": true}, {"name": "NLUJA Assam", "url": "http://www.nluassam.ac.in/", "ok": true}, {"name": "DSNLU Visakhapatnam", "url": "https://dsnlu.ac.in/", "ok": true}, {"name": "TNNLU Tiruchirappalli", "url": "https://tnnlu.ac.in/", "ok": true}, {"name": "MNLU Mumbai", "url": "https://mnlumumbai.edu.in/", "ok": true}, {"name": "MNLU Nagpur", "url": "http://www.nlunagpur.ac.in/", "ok": true}, {"name": "MNLU Chh. Sambhajinagar", "url": "https://www.mnlua.ac.in/", "ok": true}, {"name": "HPNLU Shimla", "url": "http://www.hpnlu.ac.in/", "ok": true}, {"name": "MPDNLU Jabalpur", "url": "https://www.mpdnlu.ac.in/", "ok": true}, {"name": "DBRANLU Sonipat", "url": "https://www.dbranlu.ac.in/", "ok": true}, {"name": "NLU Tripura", "url": "https://nlutripura.ac.in/", "ok": true}, {"name": "RPNLU Prayagraj", "url": "https://rpnlup.ac.in/", "ok": true}, {"name": "IIULER Goa", "url": "https://www.iiuler.edu.in/", "ok": false, "err": "no links found; page may need JavaScript"}, {"name": "NLU Meghalaya", "url": "https://www.nlumeg.ac.in/", "ok": true}, {"name": "NLU Delhi (AILET)", "url": "https://nludelhi.ac.in/", "ok": true}]},$=i=>document.getElementById(i);
+const e=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const when=t=>new Date(t).toLocaleString("en-IN",{timeZone:"Asia/Kolkata",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
+function draw(){
+ const rows=D.feed.filter(x=>!$("hot").checked||x.hot);
+ $("list").innerHTML=rows.length?rows.map(x=>`<li class="${x.hot?"hot":""}"><a href="${e(x.url)}" rel="noopener">${e(x.title)}</a><small><span>${e(x.nlu)}</span><time>${when(x.t)}</time></small></li>`).join(""):"<li>Nothing new yet. The first run only records what each site already shows.</li>";
+}
+const up=D.sites.filter(s=>s.ok).length;
+$("sum").textContent=`${up} of ${D.sites.length} sites reachable`;
+$("sites").innerHTML=D.sites.map(s=>`<li><a href="${e(s.url)}" rel="noopener">${e(s.name)}</a><small><span>${s.ok===false?e(s.err||"failed"):s.ok?"working":"not checked yet"}</span></small></li>`).join("");
+$("hot").onchange=draw;draw();
+</script>
