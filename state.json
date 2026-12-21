@@ -4146,6 +4146,7 @@
    "https://nludelhi.ac.in/research/publications/",
    "https://nludelhi.ac.in/research/research-annual-report/",
    "https://nludelhi.ac.in/research/research-centres/",
+   "https://nludelhi.ac.in/stakeholder-consultation-cambridge-nlud/",
    "https://nludelhi.ac.in/student/nlu-delhi-students-menstrual-leave-policy-2024/",
    "https://nludelhi.ac.in/student/prospectus/",
    "https://nludelhi.ac.in/students/achievements/",
@@ -4653,8 +4654,7 @@
    "ok": true
   },
   "WBNUJS Kolkata": {
-   "ok": false,
-   "err": "HTTP Error 500: Internal Server Error"
+   "ok": true
   },
   "NLU Jodhpur": {
    "ok": true
