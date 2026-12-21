@@ -4481,6 +4481,7 @@
    "https://gnlu.ac.in/Centre-for-Trade-and-Competition-Law/Home",
    "https://gnlu.ac.in/Environment-Sustainability-Climate-Justice/Home",
    "https://gnlu.ac.in/GIMC",
+   "https://gnlu.ac.in/GNLU",
    "https://gnlu.ac.in/GNLU/Admissions",
    "https://gnlu.ac.in/GNLU/Careers",
    "https://gnlu.ac.in/GNLU/Equal-Opportunity-Cell",
@@ -4661,8 +4662,7 @@
    "ok": true
   },
   "GNLU Gandhinagar and Silvassa": {
-   "ok": false,
-   "err": "The read operation timed out"
+   "ok": true
   },
   "RMLNLU Lucknow": {
    "ok": false,
