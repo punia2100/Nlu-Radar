@@ -1,5 +1,40 @@
 [
  {
+  "t": "2026-12-21T13:41:24+00:00",
+  "nlu": "CNLU Patna",
+  "title": "21.12.2026 : Advt. No.: 57/2026-27(Appt.) – Advertisement for the contractual position of Peon.",
+  "url": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Rev.-Advt.-No.-57-Advertisement-for-Peon.pdf",
+  "hot": false
+ },
+ {
+  "t": "2026-12-21T13:41:24+00:00",
+  "nlu": "CNLU Patna",
+  "title": "21.12.2026 : Advt. No.: 56/2026-27(Appt.) – Advertisement for the contractual position of Accountant.",
+  "url": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Advt.-No.-56-Accountant_Advertisement.pdf",
+  "hot": false
+ },
+ {
+  "t": "2026-12-21T13:41:24+00:00",
+  "nlu": "CNLU Patna",
+  "title": "21.12.2026 : Advt. No.: 55/2026-27(Appt.) – Advertisement for the contractual position of Research Associate (Documentation and Research).",
+  "url": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Advt.-No.-55-Research-Associate_Advertisement.pdf",
+  "hot": false
+ },
+ {
+  "t": "2026-12-21T13:41:24+00:00",
+  "nlu": "CNLU Patna",
+  "title": "21.12.2026 : Advt. No.: 54/2026-27(Appt.) – Advertisement for the contractual position of Programme Coordinator (Continuing Legal Education).",
+  "url": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Advt.-No.-54-Program-Coordinator.pdf",
+  "hot": false
+ },
+ {
+  "t": "2026-12-21T13:41:24+00:00",
+  "nlu": "CNLU Patna",
+  "title": "21.12.2026 : Advt. No.: 53/2026-27(Appt.) – Advertisement for the contractual position of Programme Coordinator (Lawyers’ Fellowship).",
+  "url": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Advt.-No.-53-Program-Coordinator-Fellowship.pdf",
+  "hot": false
+ },
+ {
   "t": "2026-12-21T11:43:37+00:00",
   "nlu": "NLIU Bhopal",
   "title": "2022_Batch_VIII_Semester_B.A.LL.B. (Hons.)_Repeat_Improvement_Result",
@@ -2062,41 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Boys Gym",
   "url": "https://www.hpnlu.ac.in/page.aspx?page=107",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Girls Gym",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=108",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Study in India",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=109",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Facilities for Differently Abled",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=111",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Students Grievance",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=88",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "About IQAC",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=53",
   "hot": false
  }
 ]
