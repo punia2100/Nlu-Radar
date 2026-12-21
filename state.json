@@ -1198,6 +1198,7 @@
    "https://www.cnlu.ac.in/wp-content/uploads/2026/11/Routine-UG-2nd-4th-6th-8th-10th-Semester.pdf",
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/07.12.2026.pdf",
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/CNLU-Minority-Coaching-Notice-regarding-APO-Mains-Enrolment.pdf",
+   "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Examination-Notice-Extension-for-Selection-of-Elective-Courses-Even-Semester-December-2026-March-2027.pdf",
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Examination-Notice-For-Backlog-Detained-3-year-LL.B.-H.pdf",
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Examination-Notice-For-Backlog-Detained-UG.pdf",
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Examination-Notice-LL.M.pdf",
@@ -4659,12 +4660,10 @@
    "ok": true
   },
   "NLU Jodhpur": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "HNLU Raipur": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "GNLU Gandhinagar and Silvassa": {
    "ok": true
@@ -4699,8 +4698,7 @@
    "ok": true
   },
   "MNLU Mumbai": {
-   "ok": false,
-   "err": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true
   },
   "MNLU Nagpur": {
    "ok": true
@@ -4712,8 +4710,7 @@
    "ok": true
   },
   "MPDNLU Jabalpur": {
-   "ok": false,
-   "err": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true
   },
   "DBRANLU Sonipat": {
    "ok": true

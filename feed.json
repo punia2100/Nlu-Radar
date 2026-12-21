@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-21T10:57:26+00:00",
+  "nlu": "CNLU Patna",
+  "title": "Examination Notice – Extension for Selection of Elective Courses (Even Semester, December 2026 – March 2027)",
+  "url": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Examination-Notice-Extension-for-Selection-of-Elective-Courses-Even-Semester-December-2026-March-2027.pdf",
+  "hot": false
+ },
+ {
   "t": "2026-12-21T10:06:22+00:00",
   "nlu": "NLIU Bhopal",
   "title": "2025_Batch_II_Semester_B.Sc.LL.B. (Hons.)[Cyber Security]_Repeat_Improvement_Result",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Notice / Circulars",
   "url": "https://www.hpnlu.ac.in/page.aspx?page=54",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "PBAS",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=127",
   "hot": false
  }
 ]
