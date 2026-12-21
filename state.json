@@ -4661,7 +4661,8 @@
    "ok": true
   },
   "GNLU Gandhinagar and Silvassa": {
-   "ok": true
+   "ok": false,
+   "err": "The read operation timed out"
   },
   "RMLNLU Lucknow": {
    "ok": false,
@@ -4693,8 +4694,7 @@
    "ok": true
   },
   "MNLU Mumbai": {
-   "ok": false,
-   "err": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true
   },
   "MNLU Nagpur": {
    "ok": true
@@ -4706,8 +4706,7 @@
    "ok": true
   },
   "MPDNLU Jabalpur": {
-   "ok": false,
-   "err": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true
   },
   "DBRANLU Sonipat": {
    "ok": true
