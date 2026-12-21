@@ -1,5 +1,26 @@
 [
  {
+  "t": "2026-12-21T11:43:37+00:00",
+  "nlu": "NLIU Bhopal",
+  "title": "2022_Batch_VIII_Semester_B.A.LL.B. (Hons.)_Repeat_Improvement_Result",
+  "url": "https://nliu.ac.in/2022_batch_viii_semester_b-a-ll-b-hons-_repeat_improvement_result/",
+  "hot": false
+ },
+ {
+  "t": "2026-12-21T11:43:37+00:00",
+  "nlu": "NLIU Bhopal",
+  "title": "2023_Batch_VI_Semester_B.Sc.LL.B. (Hons.)[Cyber Security]_Repeat_Improvement_Result",
+  "url": "https://nliu.ac.in/2023_batch_vi_semester_b-sc-ll-b-hons-cyber-security_repeat_improvement_result/",
+  "hot": false
+ },
+ {
+  "t": "2026-12-21T11:43:37+00:00",
+  "nlu": "MNLU Mumbai",
+  "title": "National Conference on “Intellectual Property andEnvironmental Sustainability: Reconciling Innovation, Equity and Ecology",
+  "url": "https://mnlumumbai.edu.in/pdf/Brochure for ENVIP Conference 2027 MNLU Mumbai.pdf",
+  "hot": false
+ },
+ {
   "t": "2026-12-21T10:57:26+00:00",
   "nlu": "CNLU Patna",
   "title": "Examination Notice – Extension for Selection of Elective Courses (Even Semester, December 2026 – March 2027)",
@@ -2076,27 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "About IQAC",
   "url": "https://www.hpnlu.ac.in/page.aspx?page=53",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Steering Committee",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=125",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Minutes",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=126",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Notice / Circulars",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=54",
   "hot": false
  }
 ]
