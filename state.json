@@ -4665,8 +4665,7 @@
    "ok": true
   },
   "WBNUJS Kolkata": {
-   "ok": false,
-   "err": "<urlopen error timed out>"
+   "ok": true
   },
   "NLU Jodhpur": {
    "ok": true
@@ -4701,7 +4700,8 @@
    "ok": true
   },
   "DSNLU Visakhapatnam": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error timed out>"
   },
   "TNNLU Tiruchirappalli": {
    "ok": true
