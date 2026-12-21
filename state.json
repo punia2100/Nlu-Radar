@@ -208,6 +208,7 @@
    "https://nliu.ac.in/14th-nyayavalokan-trial-advocacy-judgement-writing-competition-2026/",
    "https://nliu.ac.in/14th_annual_convocation_google-form_notice/",
    "https://nliu.ac.in/2023_batch_vi_semester_b-a-ll_-b-hons-_repeat_improvement_result/",
+   "https://nliu.ac.in/2025_batch_ii_semester_b-sc-ll-b-hons-cyber-security_repeat_improvement_result/",
    "https://nliu.ac.in/2025_batch_ii_semester_mclis_repeat_improvement_result/",
    "https://nliu.ac.in/251437-2/",
    "https://nliu.ac.in/2nd-ficci-clc-national-virtual-moot-court-competition-2025/",
@@ -4261,6 +4262,7 @@
    "https://nludelhi.ac.in/wp-content/uploads/2026/11/ESG-Course1.pdf",
    "https://nludelhi.ac.in/wp-content/uploads/2026/12/20261208130024.pdf",
    "https://nludelhi.ac.in/wp-content/uploads/2026/12/Corrigendum-1.12.2026.pdf",
+   "https://nludelhi.ac.in/wp-content/uploads/2026/12/EOI-for-Offering-Seminar-Courses.pdf",
    "https://nludelhi.ac.in/wp-content/uploads/2026/12/JCLT-CFP-Vol.1-2027.pdf",
    "https://nludelhi.ac.in/wp-content/uploads/2026/12/Notification.pdf",
    "https://nludelhi.refread.com/",
@@ -4657,10 +4659,12 @@
    "ok": true
   },
   "NLU Jodhpur": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "HNLU Raipur": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "GNLU Gandhinagar and Silvassa": {
    "ok": true
@@ -4695,7 +4699,8 @@
    "ok": true
   },
   "MNLU Mumbai": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "MNLU Nagpur": {
    "ok": true
@@ -4707,7 +4712,8 @@
    "ok": true
   },
   "MPDNLU Jabalpur": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "DBRANLU Sonipat": {
    "ok": true
@@ -4717,7 +4723,7 @@
   },
   "RPNLU Prayagraj": {
    "ok": false,
-   "err": "<urlopen error timed out>"
+   "err": "no links found; page may need JavaScript"
   },
   "IIULER Goa": {
    "ok": false,

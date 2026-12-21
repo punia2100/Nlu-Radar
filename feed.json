@@ -1,5 +1,19 @@
 [
  {
+  "t": "2026-12-21T10:06:22+00:00",
+  "nlu": "NLIU Bhopal",
+  "title": "2025_Batch_II_Semester_B.Sc.LL.B. (Hons.)[Cyber Security]_Repeat_Improvement_Result",
+  "url": "https://nliu.ac.in/2025_batch_ii_semester_b-sc-ll-b-hons-cyber-security_repeat_improvement_result/",
+  "hot": false
+ },
+ {
+  "t": "2026-12-21T10:06:22+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "Call for Expression of Interest to offer Seminar Courses",
+  "url": "https://nludelhi.ac.in/wp-content/uploads/2026/12/EOI-for-Offering-Seminar-Courses.pdf",
+  "hot": false
+ },
+ {
   "t": "2026-12-21T05:40:37+00:00",
   "nlu": "NLU Delhi (AILET)",
   "title": "Stakeholder consultation (Cambridge NLUD)",
@@ -2083,20 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "PBAS",
   "url": "https://www.hpnlu.ac.in/page.aspx?page=127",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Geotagged Photographs",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=128",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Student Satisfaction Survey",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=129",
   "hot": false
  }
 ]
