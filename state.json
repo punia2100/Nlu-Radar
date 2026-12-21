@@ -4668,10 +4668,12 @@
    "ok": true
   },
   "NLU Jodhpur": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "HNLU Raipur": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "GNLU Gandhinagar and Silvassa": {
    "ok": true
