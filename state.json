@@ -4665,7 +4665,8 @@
    "ok": true
   },
   "WBNUJS Kolkata": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error timed out>"
   },
   "NLU Jodhpur": {
    "ok": true
