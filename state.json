@@ -4667,8 +4667,7 @@
    "ok": true
   },
   "WBNUJS Kolkata": {
-   "ok": false,
-   "err": "HTTP Error 500: Internal Server Error"
+   "ok": true
   },
   "NLU Jodhpur": {
    "ok": true
@@ -4703,8 +4702,7 @@
    "ok": true
   },
   "DSNLU Visakhapatnam": {
-   "ok": false,
-   "err": "<urlopen error timed out>"
+   "ok": true
   },
   "TNNLU Tiruchirappalli": {
    "ok": true
