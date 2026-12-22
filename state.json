@@ -1220,6 +1220,7 @@
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Poster-Final.pdf",
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Provisional-List-of-Selected-Candidates-for-admission-in-Ph.D.-15.12.2026.pdf",
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Rev.-Advt.-No.-57-Advertisement-for-Peon.pdf",
+   "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Revised-Allotment-of-LL.M.-Dissertation-Topic-2026-27.pdf",
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Revised-Notice-for-Allotment-of-Seminar-Paper-II-6th-Sem-Session-2024-29.pdf",
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/WEB-Re-eavaluation-Result-Sep-oct-26.pdf",
    "https://www.flyingstars.co/",
@@ -4666,7 +4667,8 @@
    "ok": true
   },
   "WBNUJS Kolkata": {
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 500: Internal Server Error"
   },
   "NLU Jodhpur": {
    "ok": true
@@ -4701,7 +4703,8 @@
    "ok": true
   },
   "DSNLU Visakhapatnam": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error timed out>"
   },
   "TNNLU Tiruchirappalli": {
    "ok": true

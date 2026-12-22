@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-22T09:25:58+00:00",
+  "nlu": "CNLU Patna",
+  "title": "Revised Examination Notice (Allotment of LL.M. Dissertation Topic (2026-27)",
+  "url": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Revised-Allotment-of-LL.M.-Dissertation-Topic-2026-27.pdf",
+  "hot": true
+ },
+ {
   "t": "2026-12-22T07:33:06+00:00",
   "nlu": "NALSAR Hyderabad",
   "title": "https://nalsar.ac.in/event/international-capacity-building-programme-on-intersection-of-law-and-social-sciences-by-nalsar-and-st-xaviers-university-kolkata/",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Student Counselor",
   "url": "https://www.hpnlu.ac.in/page.aspx?page=105",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "HPNLU Gym",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=106",
   "hot": false
  }
 ]
