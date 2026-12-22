@@ -4713,7 +4713,8 @@
    "ok": true
   },
   "MNLU Chh. Sambhajinagar": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "HPNLU Shimla": {
    "ok": true
@@ -4729,7 +4730,7 @@
   },
   "RPNLU Prayagraj": {
    "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "err": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "IIULER Goa": {
    "ok": false,
