@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-22T14:33:32+00:00",
+  "nlu": "DSNLU Visakhapatnam",
+  "title": "DSNLU Committees",
+  "url": "https://dsnlu.ac.in/wp-content/uploads/2026/12/Updated_Proceedings_DSNLU_Committees.pdf",
+  "hot": false
+ },
+ {
   "t": "2026-12-22T09:25:58+00:00",
   "nlu": "CNLU Patna",
   "title": "Revised Examination Notice (Allotment of LL.M. Dissertation Topic (2026-27)",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Health and Wellness Centre",
   "url": "https://www.hpnlu.ac.in/page.aspx?page=104",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Student Counselor",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=105",
   "hot": false
  }
 ]
