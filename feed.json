@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-22T07:33:06+00:00",
+  "nlu": "NALSAR Hyderabad",
+  "title": "https://nalsar.ac.in/event/international-capacity-building-programme-on-intersection-of-law-and-social-sciences-by-nalsar-and-st-xaviers-university-kolkata/",
+  "url": "https://nalsar.ac.in/event/international-capacity-building-programme-on-intersection-of-law-and-social-sciences-by-nalsar-and-st-xaviers-university-kolkata/",
+  "hot": false
+ },
+ {
   "t": "2026-12-21T13:41:24+00:00",
   "nlu": "CNLU Patna",
   "title": "21.12.2026 : Advt. No.: 57/2026-27(Appt.) – Advertisement for the contractual position of Peon.",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "HPNLU Gym",
   "url": "https://www.hpnlu.ac.in/page.aspx?page=106",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Boys Gym",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=107",
   "hot": false
  }
 ]
