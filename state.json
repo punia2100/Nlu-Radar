@@ -4739,8 +4739,7 @@
    "ok": true
   },
   "RPNLU Prayagraj": {
-   "ok": false,
-   "err": "<urlopen error timed out>"
+   "ok": true
   },
   "IIULER Goa": {
    "ok": false,
