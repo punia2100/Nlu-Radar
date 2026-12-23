@@ -1,5 +1,26 @@
 [
  {
+  "t": "2026-12-23T11:36:41+00:00",
+  "nlu": "HPNLU Shimla",
+  "title": "Volume-VII (2026)",
+  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=69",
+  "hot": false
+ },
+ {
+  "t": "2026-12-23T11:36:41+00:00",
+  "nlu": "HPNLU Shimla",
+  "title": "Call for Papers HPNLU JEDM",
+  "url": "https://www.hpnlu.ac.in/PDF/3dded13f-8872-48ee-80a9-85d6302445f9.pdf",
+  "hot": false
+ },
+ {
+  "t": "2026-12-23T11:36:41+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "Sports Law and Integrity Summit 2027",
+  "url": "https://nludelhi.ac.in/sports-law-and-integrity-summit-2027/",
+  "hot": false
+ },
+ {
   "t": "2026-12-23T10:55:08+00:00",
   "nlu": "RGNUL Patiala",
   "title": "basic-life-support-and-cpr-workshop-for-rgnul-staff-22-12-26",
@@ -2076,27 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Attendance",
   "url": "https://www.hpnlu.ac.in/page.aspx?page=38",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Result",
-  "url": "https://www.hpnlu.ac.in/result-course.aspx",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Old Question Papers",
-  "url": "https://www.hpnlu.ac.in/question-paper-course.aspx",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "News/Events",
-  "url": "https://www.hpnlu.ac.in/news.aspx",
   "hot": false
  }
 ]
