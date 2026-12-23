@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-23T13:32:23+00:00",
+  "nlu": "NALSAR Hyderabad",
+  "title": "Animal Law Centre",
+  "url": "https://nalsar.ac.in/news-and-events/job-openings/advertisement-for-the-post-of-implementation-coordinator-for-the-alpn-project/",
+  "hot": false
+ },
+ {
   "t": "2026-12-23T11:36:41+00:00",
   "nlu": "HPNLU Shimla",
   "title": "Volume-VII (2026)",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Rules & Regulations",
   "url": "https://www.hpnlu.ac.in/page.aspx?page=36",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Attendance",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=38",
   "hot": false
  }
 ]
