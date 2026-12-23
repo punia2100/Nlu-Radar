@@ -1,5 +1,19 @@
 [
  {
+  "t": "2026-12-23T14:29:40+00:00",
+  "nlu": "NALSAR Hyderabad",
+  "title": "Mr. Sriram Taranikanti, IAS (Retd.) joins NALSAR as Distinguished Professor of Administrative Law & Public Policy 23 Dec 2026",
+  "url": "https://nalsar.ac.in/news/mr-sriram-taranikanti-ias-retd-joins-nalsar-as-distinguished-professor-of-administrative-law-public-policy/",
+  "hot": false
+ },
+ {
+  "t": "2026-12-23T14:29:40+00:00",
+  "nlu": "GNLU Gandhinagar and Silvassa",
+  "title": "2312-26/1454/01: 4th International Conference on Climate Justice and Sustainable Environment (ICCJSE 2027) on 6th and 7th February 2027 NEW",
+  "url": "https://gnlu.ac.in/GNLU/News/2312-26%252f1454%252f01%3a+4th+International+Conference+on+Climate+Justice+and+Sustainable+Environment+(ICCJSE+2027)+on+6th+and+7th+February+2027",
+  "hot": false
+ },
+ {
   "t": "2026-12-23T13:32:23+00:00",
   "nlu": "NALSAR Hyderabad",
   "title": "Animal Law Centre",
@@ -2083,20 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Legal Innovation and Incubation Cell",
   "url": "https://www.hpnlu.ac.in/societie-level-2.aspx?ref-id=11",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "International Cooperation",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=96",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Rules & Regulations",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=36",
   "hot": false
  }
 ]
