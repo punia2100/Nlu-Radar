@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-23T10:08:50+00:00",
+  "nlu": "RGNUL Patiala",
+  "title": "surana-and-surana-india-rounds-of-31st-stetson-international-environmental-moot-court-competition,-3-5-december,-2026",
+  "url": "https://www.rgnul.ac.in/photo-gallery/3360/surana-and-surana-india-rounds-of-31st-stetson-international-environmental-moot-court-competition,-3-5-december,-2026",
+  "hot": false
+ },
+ {
   "t": "2026-12-22T14:33:32+00:00",
   "nlu": "DSNLU Visakhapatnam",
   "title": "DSNLU Committees",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Achievements & Activities",
   "url": "https://www.hpnlu.ac.in/page.aspx?page=95",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Health and Wellness Centre",
-  "url": "https://www.hpnlu.ac.in/page.aspx?page=104",
   "hot": false
  }
 ]
