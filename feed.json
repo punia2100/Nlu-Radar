@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-24T08:18:21+00:00",
+  "nlu": "NUSRL Ranchi",
+  "title": "COMMITTEES",
+  "url": "https://nusrlranchi.ac.in/wp-content/uploads/2026/12/COMMITTEES-1-1-1.pdf",
+  "hot": false
+ },
+ {
   "t": "2026-12-23T14:29:40+00:00",
   "nlu": "NALSAR Hyderabad",
   "title": "Mr. Sriram Taranikanti, IAS (Retd.) joins NALSAR as Distinguished Professor of Administrative Law & Public Policy 23 Dec 2026",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Rotaract Club, HPNLU",
   "url": "https://www.hpnlu.ac.in/societie-level-2.aspx?ref-id=10",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Legal Innovation and Incubation Cell",
-  "url": "https://www.hpnlu.ac.in/societie-level-2.aspx?ref-id=11",
   "hot": false
  }
 ]

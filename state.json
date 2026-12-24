@@ -1669,6 +1669,7 @@
    "https://nusrlranchi.ac.in/wp-content/uploads/2026/10/phd-notification-2026-1.pdf",
    "https://nusrlranchi.ac.in/wp-content/uploads/2026/11/COMMITTEES-1-1.pdf",
    "https://nusrlranchi.ac.in/wp-content/uploads/2026/11/Committee-Center-Details-1.pdf",
+   "https://nusrlranchi.ac.in/wp-content/uploads/2026/12/COMMITTEES-1-1-1.pdf",
    "https://nusrlranchi.ac.in/wp-content/uploads/2026/12/Ph.D.-Admission-Batch-October-2026.pdf",
    "https://nusrlranchi.ac.in/wp-content/uploads/2026/12/RECRUITMENT-NOTICE-FOR-CONTRACTUAL-APPOINTMENT-1.pdf",
    "https://nusrlranchi.ac.in/wp-content/uploads/2026/12/Schedule-of-Ph.D.-Entrance-Examination-and-Interview-Batch-2026-copy-copy.pdf",
@@ -4680,12 +4681,10 @@
    "ok": true
   },
   "NLU Jodhpur": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "HNLU Raipur": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "GNLU Gandhinagar and Silvassa": {
    "ok": true
@@ -4705,12 +4704,10 @@
    "err": "HTTP Error 403: Forbidden"
   },
   "NLU Odisha": {
-   "ok": false,
-   "err": "HTTP Error 403: Forbidden"
+   "ok": true
   },
   "NUSRL Ranchi": {
-   "ok": false,
-   "err": "HTTP Error 403: Forbidden"
+   "ok": true
   },
   "NLUJA Assam": {
    "ok": true
@@ -4722,8 +4719,7 @@
    "ok": true
   },
   "MNLU Mumbai": {
-   "ok": false,
-   "err": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true
   },
   "MNLU Nagpur": {
    "ok": true
@@ -4735,19 +4731,16 @@
    "ok": true
   },
   "MPDNLU Jabalpur": {
-   "ok": false,
-   "err": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true
   },
   "DBRANLU Sonipat": {
    "ok": true
   },
   "NLU Tripura": {
-   "ok": false,
-   "err": "HTTP Error 403: Forbidden"
+   "ok": true
   },
   "RPNLU Prayagraj": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "IIULER Goa": {
    "ok": false,
