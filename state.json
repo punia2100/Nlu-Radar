@@ -4696,7 +4696,8 @@
    "ok": true
   },
   "WBNUJS Kolkata": {
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 500: Internal Server Error"
   },
   "NLU Jodhpur": {
    "ok": true
