@@ -1,5 +1,33 @@
 [
  {
+  "t": "2026-12-24T18:14:17+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "View on Facebook",
+  "url": "https://www.facebook.com/41057109035_1726976335889053",
+  "hot": false
+ },
+ {
+  "t": "2026-12-24T18:14:17+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "41057109035_1726976335889053",
+  "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1726976335889053",
+  "hot": false
+ },
+ {
+  "t": "2026-12-24T18:14:17+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "41057109035_1726976335889053",
+  "url": "https://twitter.com/intent/tweet?text=https://www.facebook.com/41057109035_1726976335889053",
+  "hot": false
+ },
+ {
+  "t": "2026-12-24T18:14:17+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "41057109035_1726976335889053",
+  "url": "https://www.linkedin.com/shareArticle?mini=true&url=https://www.facebook.com/41057109035_1726976335889053",
+  "hot": false
+ },
+ {
   "t": "2026-12-24T12:28:59+00:00",
   "nlu": "CNLU Patna",
   "title": "Notice for Allotment of Elective Courses (2)",
@@ -2069,34 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Centre for Environmental Studies",
   "url": "https://www.hpnlu.ac.in/research.aspx?ref-id=3",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "The Green Bulletin",
-  "url": "https://www.hpnlu.ac.in/research.aspx?ref-id=19",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Centre for Business Law and Economics",
-  "url": "https://www.hpnlu.ac.in/research.aspx?ref-id=2",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Centre for Philosophy and Comparative Law Studies",
-  "url": "https://www.hpnlu.ac.in/research.aspx?ref-id=5",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "In News",
-  "url": "https://www.hpnlu.ac.in/research.aspx?ref-id=18",
   "hot": false
  }
 ]
