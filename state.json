@@ -4712,8 +4712,7 @@
    "err": "<urlopen error timed out>"
   },
   "RGNUL Patiala": {
-   "ok": false,
-   "err": "The read operation timed out"
+   "ok": true
   },
   "CNLU Patna": {
    "ok": true
