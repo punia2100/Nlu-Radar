@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-24T12:28:59+00:00",
+  "nlu": "CNLU Patna",
+  "title": "Notice for Allotment of Elective Courses (2)",
+  "url": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/2-Notice-for-Allotment-Elective-Courses-Dec-2026-April-2027.pdf",
+  "hot": true
+ },
+ {
   "t": "2026-12-24T10:57:16+00:00",
   "nlu": "CNLU Patna",
   "title": "Examination Notice: Application for Viewing and Re-evaluation of Answer Books of Repeat End Semester Examination, December 2026 (3-Year LL.B. (Hons.)",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "In News",
   "url": "https://www.hpnlu.ac.in/research.aspx?ref-id=18",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Centre for Personal Law Studies",
-  "url": "https://www.hpnlu.ac.in/research.aspx?ref-id=7",
   "hot": false
  }
 ]

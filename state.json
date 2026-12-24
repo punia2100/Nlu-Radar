@@ -1208,6 +1208,7 @@
    "https://www.cnlu.ac.in/wp-content/uploads/2026/11/Routine-UG-2nd-4th-6th-8th-10th-Semester.pdf",
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/07.12.2026.pdf",
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/1-SEM-LLM-2026-27-Dec-26.pdf",
+   "https://www.cnlu.ac.in/wp-content/uploads/2026/12/2-Notice-for-Allotment-Elective-Courses-Dec-2026-April-2027.pdf",
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Advt.-No.-53-Program-Coordinator-Fellowship.pdf",
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Advt.-No.-54-Program-Coordinator.pdf",
    "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Advt.-No.-55-Research-Associate_Advertisement.pdf",
@@ -4731,8 +4732,7 @@
    "ok": true
   },
   "DSNLU Visakhapatnam": {
-   "ok": false,
-   "err": "<urlopen error timed out>"
+   "ok": true
   },
   "TNNLU Tiruchirappalli": {
    "ok": true
