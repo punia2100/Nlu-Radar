@@ -4711,7 +4711,8 @@
    "err": "<urlopen error timed out>"
   },
   "RGNUL Patiala": {
-   "ok": true
+   "ok": false,
+   "err": "The read operation timed out"
   },
   "CNLU Patna": {
    "ok": true
@@ -4730,7 +4731,8 @@
    "ok": true
   },
   "DSNLU Visakhapatnam": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error timed out>"
   },
   "TNNLU Tiruchirappalli": {
    "ok": true
