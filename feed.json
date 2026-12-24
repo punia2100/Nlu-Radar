@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-24T19:09:27+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "ISoftApplications",
+  "url": "https://isoftapplications.com/",
+  "hot": false
+ },
+ {
   "t": "2026-12-24T18:14:17+00:00",
   "nlu": "NLU Delhi (AILET)",
   "title": "View on Facebook",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Centres",
   "url": "https://www.hpnlu.ac.in/research.aspx?ref-id=0",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Centre for Environmental Studies",
-  "url": "https://www.hpnlu.ac.in/research.aspx?ref-id=3",
   "hot": false
  }
 ]
