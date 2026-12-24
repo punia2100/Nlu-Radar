@@ -4680,10 +4680,12 @@
    "ok": true
   },
   "NLU Jodhpur": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "HNLU Raipur": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "GNLU Gandhinagar and Silvassa": {
    "ok": true
@@ -4703,23 +4705,25 @@
    "err": "HTTP Error 403: Forbidden"
   },
   "NLU Odisha": {
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 403: Forbidden"
   },
   "NUSRL Ranchi": {
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 403: Forbidden"
   },
   "NLUJA Assam": {
    "ok": true
   },
   "DSNLU Visakhapatnam": {
-   "ok": false,
-   "err": "<urlopen error timed out>"
+   "ok": true
   },
   "TNNLU Tiruchirappalli": {
    "ok": true
   },
   "MNLU Mumbai": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "MNLU Nagpur": {
    "ok": true
@@ -4731,16 +4735,19 @@
    "ok": true
   },
   "MPDNLU Jabalpur": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "DBRANLU Sonipat": {
    "ok": true
   },
   "NLU Tripura": {
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 403: Forbidden"
   },
   "RPNLU Prayagraj": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "IIULER Goa": {
    "ok": false,
