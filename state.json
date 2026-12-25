@@ -4705,13 +4705,16 @@
    "ok": true
   },
   "WBNUJS Kolkata": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error timed out>"
   },
   "NLU Jodhpur": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "HNLU Raipur": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "GNLU Gandhinagar and Silvassa": {
    "ok": true
@@ -4746,7 +4749,8 @@
    "ok": true
   },
   "MNLU Mumbai": {
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 403: Forbidden"
   },
   "MNLU Nagpur": {
    "ok": true
@@ -4758,7 +4762,8 @@
    "ok": true
   },
   "MPDNLU Jabalpur": {
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 403: Forbidden"
   },
   "DBRANLU Sonipat": {
    "ok": true
@@ -4767,7 +4772,8 @@
    "ok": true
   },
   "RPNLU Prayagraj": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "IIULER Goa": {
    "ok": false,
