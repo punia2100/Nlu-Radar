@@ -1,5 +1,26 @@
 [
  {
+  "t": "2026-12-25T01:48:01+00:00",
+  "nlu": "MNLU Nagpur",
+  "title": "Expression of Interest (EOI)-Banking, E-Banking and Payment Gateway Services from Nationalised and Scheduled Banks",
+  "url": "http://www.nlunagpur.ac.in/PDF/2026/07 EOI_ Banking Services.pdf",
+  "hot": false
+ },
+ {
+  "t": "2026-12-25T01:48:01+00:00",
+  "nlu": "MNLU Nagpur",
+  "title": "Expression of Interest (EOI)-Appointment of Professional Agency/Chartered Accountant Firm for Physical Verification, Valuation, Identification, Tagging and Reconciliation of University Assets",
+  "url": "http://www.nlunagpur.ac.in/PDF/2026/Final EOI for University Assets Verification Dt. 24.12.2026.pdf",
+  "hot": false
+ },
+ {
+  "t": "2026-12-25T01:48:01+00:00",
+  "nlu": "MNLU Nagpur",
+  "title": "E-Tender-Housekeeping Services at the University's Waranga Campus and Extended Campus, Dongargaon",
+  "url": "http://www.nlunagpur.ac.in/251226-tender.php",
+  "hot": false
+ },
+ {
   "t": "2026-12-24T19:09:27+00:00",
   "nlu": "NLU Delhi (AILET)",
   "title": "ISoftApplications",
@@ -2076,27 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Volume - I (2024)",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=52",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume - II (2025)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=54",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume - III (2026)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=64",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Centres",
-  "url": "https://www.hpnlu.ac.in/research.aspx?ref-id=0",
   "hot": false
  }
 ]
