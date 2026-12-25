@@ -4705,8 +4705,7 @@
    "ok": true
   },
   "WBNUJS Kolkata": {
-   "ok": false,
-   "err": "<urlopen error timed out>"
+   "ok": true
   },
   "NLU Jodhpur": {
    "ok": false,
@@ -4750,7 +4749,7 @@
   },
   "MNLU Mumbai": {
    "ok": false,
-   "err": "HTTP Error 403: Forbidden"
+   "err": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "MNLU Nagpur": {
    "ok": true
@@ -4763,7 +4762,7 @@
   },
   "MPDNLU Jabalpur": {
    "ok": false,
-   "err": "HTTP Error 403: Forbidden"
+   "err": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "DBRANLU Sonipat": {
    "ok": true
