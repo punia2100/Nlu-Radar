@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-25T02:35:03+00:00",
+  "nlu": "NUSRL Ranchi",
+  "title": "https://nusrlranchi.ac.in/announcements/faculty-recruitment-notification/",
+  "url": "https://nusrlranchi.ac.in/announcements/faculty-recruitment-notification/",
+  "hot": false
+ },
+ {
   "t": "2026-12-25T01:48:01+00:00",
   "nlu": "MNLU Nagpur",
   "title": "Expression of Interest (EOI)-Banking, E-Banking and Payment Gateway Services from Nationalised and Scheduled Banks",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "HPNLU Journal of Disability Studies",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=65",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume - I (2024)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=52",
   "hot": false
  }
 ]

@@ -1496,6 +1496,7 @@
    "https://nusrlranchi.ac.in/alumni/",
    "https://nusrlranchi.ac.in/announcements/",
    "https://nusrlranchi.ac.in/announcements/expressions-of-interest-for-the-contractual-position-of-one-research-assistant-under-the-dpiit-ipr/",
+   "https://nusrlranchi.ac.in/announcements/faculty-recruitment-notification/",
    "https://nusrlranchi.ac.in/announcements/recruitment-notification-non-teaching/",
    "https://nusrlranchi.ac.in/annual-report/",
    "https://nusrlranchi.ac.in/anti-ragging-cell/",
@@ -4766,7 +4767,8 @@
    "ok": true
   },
   "RPNLU Prayagraj": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error timed out>"
   },
   "IIULER Goa": {
    "ok": false,
