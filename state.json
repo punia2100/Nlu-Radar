@@ -4086,6 +4086,7 @@
    "https://nludelhi.ac.in/ctcl-nlud-courses/",
    "https://nludelhi.ac.in/dean-rp-sd.html",
    "https://nludelhi.ac.in/deans/",
+   "https://nludelhi.ac.in/digital-consumer-justice-from-digitisation-to-transformation-date-24th-december-2026/",
    "https://nludelhi.ac.in/doctoral-committee/",
    "https://nludelhi.ac.in/download/act/mobile/index.html",
    "https://nludelhi.ac.in/established-chairs-of-national-law-university-delhi/",
@@ -4318,7 +4319,9 @@
    "https://twitter.com/intent/tweet?text=https://www.facebook.com/41057109035_1720617449858275",
    "https://twitter.com/intent/tweet?text=https://www.facebook.com/41057109035_1725758319344188",
    "https://twitter.com/intent/tweet?text=https://www.facebook.com/41057109035_1725938172659536",
+   "https://twitter.com/intent/tweet?text=https://www.facebook.com/41057109035_1726898589230161",
    "https://twitter.com/intent/tweet?text=https://www.facebook.com/41057109035_1726976335889053",
+   "https://twitter.com/intent/tweet?text=https://www.facebook.com/41057109035_1727984299121590",
    "https://www.cllra.com/journal-articles",
    "https://www.facebook.com/41057109035_1717501373503216",
    "https://www.facebook.com/41057109035_1717522333501120",
@@ -4332,7 +4335,9 @@
    "https://www.facebook.com/41057109035_1720617449858275",
    "https://www.facebook.com/41057109035_1725758319344188",
    "https://www.facebook.com/41057109035_1725938172659536",
+   "https://www.facebook.com/41057109035_1726898589230161",
    "https://www.facebook.com/41057109035_1726976335889053",
+   "https://www.facebook.com/41057109035_1727984299121590",
    "https://www.facebook.com/nludelhi",
    "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1717501373503216",
    "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1717522333501120",
@@ -4346,7 +4351,9 @@
    "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1720617449858275",
    "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1725758319344188",
    "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1725938172659536",
+   "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1726898589230161",
    "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1726976335889053",
+   "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1727984299121590",
    "https://www.instagram.com/nludofficial/",
    "https://www.instagram.com/p/Dd-GkqYkwCX/",
    "https://www.instagram.com/p/Dd1RWXjk5lD/",
@@ -4461,7 +4468,9 @@
    "https://www.linkedin.com/shareArticle?mini=true&url=https://www.facebook.com/41057109035_1720617449858275",
    "https://www.linkedin.com/shareArticle?mini=true&url=https://www.facebook.com/41057109035_1725758319344188",
    "https://www.linkedin.com/shareArticle?mini=true&url=https://www.facebook.com/41057109035_1725938172659536",
+   "https://www.linkedin.com/shareArticle?mini=true&url=https://www.facebook.com/41057109035_1726898589230161",
    "https://www.linkedin.com/shareArticle?mini=true&url=https://www.facebook.com/41057109035_1726976335889053",
+   "https://www.linkedin.com/shareArticle?mini=true&url=https://www.facebook.com/41057109035_1727984299121590",
    "https://www.youtube.com/@NLUNewDelhi",
    "https://www.youtube.com/watch?v=0reyztrcLr4&list=PLXGM2kye3jJO5AJ_X7-MAyzI2beBF5rlM&index=5",
    "https://www.youtube.com/watch?v=1hn2uq-BbHo&list=PLXGM2kye3jJO5AJ_X7-MAyzI2beBF5rlM&index=6",
@@ -4708,10 +4717,12 @@
    "ok": true
   },
   "NLU Jodhpur": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "HNLU Raipur": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "GNLU Gandhinagar and Silvassa": {
    "ok": true
@@ -4746,7 +4757,8 @@
    "ok": true
   },
   "MNLU Mumbai": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "MNLU Nagpur": {
    "ok": true
@@ -4758,7 +4770,8 @@
    "ok": true
   },
   "MPDNLU Jabalpur": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "DBRANLU Sonipat": {
    "ok": true
@@ -4767,7 +4780,8 @@
    "ok": true
   },
   "RPNLU Prayagraj": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "IIULER Goa": {
    "ok": false,
