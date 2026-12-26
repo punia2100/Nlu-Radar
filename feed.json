@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-26T07:23:13+00:00",
+  "nlu": "MPDNLU Jabalpur",
+  "title": "View Detail",
+  "url": "https://www.mpdnlu.ac.in/assets/pdf/Call for Supply of Newspapers & Magazines final.pdf",
+  "hot": false
+ },
+ {
   "t": "2026-12-26T06:15:13+00:00",
   "nlu": "NLU Delhi (AILET)",
   "title": "Digital Consumer Justice: From Digitisation to Transformation (Date: 24th December, 2026)",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Volume-I",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=33",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-II",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=55",
   "hot": false
  }
 ]

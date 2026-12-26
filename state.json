@@ -3532,6 +3532,7 @@
    "https://www.mpdnlu.ac.in/assets/pdf/33 Printer Cartridge.pdf",
    "https://www.mpdnlu.ac.in/assets/pdf/Answer Key of All India Ph.D. Entrance Exam 2025, 03 August DNLU_2025.pdf",
    "https://www.mpdnlu.ac.in/assets/pdf/Brochure_Certificate_Course_on_Mediation.pdf",
+   "https://www.mpdnlu.ac.in/assets/pdf/Call for Supply of Newspapers & Magazines final.pdf",
    "https://www.mpdnlu.ac.in/assets/pdf/Directory_of_Faculty.pdf",
    "https://www.mpdnlu.ac.in/assets/pdf/Housekeeping Items Rate Contract.pdf",
    "https://www.mpdnlu.ac.in/assets/pdf/National Essay Writing Competition Brochure.pdf",
@@ -4714,7 +4715,8 @@
    "ok": true
   },
   "WBNUJS Kolkata": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error timed out>"
   },
   "NLU Jodhpur": {
    "ok": false,
@@ -4757,8 +4759,7 @@
    "ok": true
   },
   "MNLU Mumbai": {
-   "ok": false,
-   "err": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true
   },
   "MNLU Nagpur": {
    "ok": true
@@ -4770,8 +4771,7 @@
    "ok": true
   },
   "MPDNLU Jabalpur": {
-   "ok": false,
-   "err": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true
   },
   "DBRANLU Sonipat": {
    "ok": true
