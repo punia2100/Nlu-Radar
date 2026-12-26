@@ -4302,6 +4302,7 @@
    "https://nludelhi.ac.in/wp-content/uploads/2026/12/EOI-for-Offering-Seminar-Courses.pdf",
    "https://nludelhi.ac.in/wp-content/uploads/2026/12/JCLT-CFP-Vol.1-2027.pdf",
    "https://nludelhi.ac.in/wp-content/uploads/2026/12/NLUD-CTCL_Call_for_Field_Researchers-23122026.pdf",
+   "https://nludelhi.ac.in/wp-content/uploads/2026/12/NLUD-Institutional-Development-Plan-2027-2032.pdf",
    "https://nludelhi.ac.in/wp-content/uploads/2026/12/Notification.pdf",
    "https://nludelhi.refread.com/",
    "https://nludjls.nludelhi.ac.in/",
@@ -4718,10 +4719,12 @@
    "ok": true
   },
   "NLU Jodhpur": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "HNLU Raipur": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "GNLU Gandhinagar and Silvassa": {
    "ok": true
@@ -4750,8 +4753,7 @@
    "ok": true
   },
   "DSNLU Visakhapatnam": {
-   "ok": false,
-   "err": "<urlopen error timed out>"
+   "ok": true
   },
   "TNNLU Tiruchirappalli": {
    "ok": true
@@ -4778,7 +4780,8 @@
    "ok": true
   },
   "RPNLU Prayagraj": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "IIULER Goa": {
    "ok": false,

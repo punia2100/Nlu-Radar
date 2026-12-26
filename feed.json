@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-26T10:13:17+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "Institutional Development Plan (2027-2032)",
+  "url": "https://nludelhi.ac.in/wp-content/uploads/2026/12/NLUD-Institutional-Development-Plan-2027-2032.pdf",
+  "hot": false
+ },
+ {
   "t": "2026-12-26T07:23:13+00:00",
   "nlu": "MPDNLU Jabalpur",
   "title": "View Detail",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Intellectual Property Innovation Review (IPIR)",
   "url": "https://www.hpnlu.ac.in/journal-level-2.aspx?ref-id=32",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-I",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=33",
   "hot": false
  }
 ]
