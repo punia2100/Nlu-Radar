@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-26T11:58:27+00:00",
+  "nlu": "MNLU Mumbai",
+  "title": "Enroll Now Executive Certificate Program in DPDP Act & Healthcare Governance",
+  "url": "https://imlindia.com/executive-certificate-program-in-dpdp-act-healthcare-governance/",
+  "hot": false
+ },
+ {
   "t": "2026-12-26T10:13:17+00:00",
   "nlu": "NLU Delhi (AILET)",
   "title": "Institutional Development Plan (2027-2032)",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Archives",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=31",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Intellectual Property Innovation Review (IPIR)",
-  "url": "https://www.hpnlu.ac.in/journal-level-2.aspx?ref-id=32",
   "hot": false
  }
 ]
