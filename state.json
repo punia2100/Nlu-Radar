@@ -4721,12 +4721,10 @@
    "ok": true
   },
   "NLU Jodhpur": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "HNLU Raipur": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "GNLU Gandhinagar and Silvassa": {
    "ok": true
@@ -4755,7 +4753,8 @@
    "ok": true
   },
   "DSNLU Visakhapatnam": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error timed out>"
   },
   "TNNLU Tiruchirappalli": {
    "ok": true
@@ -4782,8 +4781,7 @@
    "ok": true
   },
   "RPNLU Prayagraj": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "IIULER Goa": {
    "ok": false,
