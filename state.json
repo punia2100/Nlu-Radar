@@ -4706,7 +4706,8 @@
  },
  "status": {
   "Consortium of NLUs (CLAT)": {
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 504: Gateway Time-out"
   },
   "NLSIU Bengaluru": {
    "ok": true
