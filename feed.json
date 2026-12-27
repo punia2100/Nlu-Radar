@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-27T05:58:56+00:00",
+  "nlu": "NLU Tripura",
+  "title": "https://nlutripura.ac.in/gallery/girls-hostel-construction-update/",
+  "url": "https://nlutripura.ac.in/gallery/girls-hostel-construction-update/",
+  "hot": false
+ },
+ {
   "t": "2026-12-26T11:58:27+00:00",
   "nlu": "MNLU Mumbai",
   "title": "Enroll Now Executive Certificate Program in DPDP Act & Healthcare Governance",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Volume-V",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=66",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Archives",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=31",
   "hot": false
  }
 ]
