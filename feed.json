@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-28T06:38:25+00:00",
+  "nlu": "NLSIU Bengaluru",
+  "title": "Public Self Disclosure – HEIs",
+  "url": "https://www.nls.ac.in/wp-content/uploads/2026/12/Public-Self-disclosure-by-Higher-Education-Institutions.pdf",
+  "hot": false
+ },
+ {
   "t": "2026-12-28T05:40:10+00:00",
   "nlu": "DBRANLU Sonipat",
   "title": "The Hindu Haryana Governor calls for accessible, impartial justice at Dr. B.R. Ambedkar National Law University convocation",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Volume-III",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=49",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-IV",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=57",
   "hot": false
  }
 ]
