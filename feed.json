@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-28T05:40:10+00:00",
+  "nlu": "DBRANLU Sonipat",
+  "title": "The Hindu Haryana Governor calls for accessible, impartial justice at Dr. B.R. Ambedkar National Law University convocation",
+  "url": "https://www.thehindu.com/news/national/haryana/haryana-governor-calls-for-accessible-impartial-justice-at-dr-br-ambedkar-national-law-university-convocation/article71859344.ece",
+  "hot": false
+ },
+ {
   "t": "2026-12-27T05:58:56+00:00",
   "nlu": "NLU Tripura",
   "title": "https://nlutripura.ac.in/gallery/girls-hostel-construction-update/",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Volume-IV",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=57",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-V",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=66",
   "hot": false
  }
 ]
