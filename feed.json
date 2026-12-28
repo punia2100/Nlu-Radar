@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-28T12:47:17+00:00",
+  "nlu": "NLU Tripura",
+  "title": "extension-of-last-date-tender.pdf",
+  "url": "https://nlutripura.ac.in/wp-content/uploads/2026/12/extension-of-last-date-tender.pdf",
+  "hot": false
+ },
+ {
   "t": "2026-12-28T06:38:25+00:00",
   "nlu": "NLSIU Bengaluru",
   "title": "Public Self Disclosure – HEIs",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Volume-II",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=39",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-III",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=49",
   "hot": false
  }
 ]

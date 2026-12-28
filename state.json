@@ -3896,6 +3896,7 @@
    "https://nlutripura.ac.in/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-25-at-6.21.48-PM.pdf",
    "https://nlutripura.ac.in/wp-content/uploads/2026/12/Flyer-CTSSJ.pdf",
    "https://nlutripura.ac.in/wp-content/uploads/2026/12/Flyer.pdf",
+   "https://nlutripura.ac.in/wp-content/uploads/2026/12/extension-of-last-date-tender.pdf",
    "https://nlutripura.ac.in/yoga-and-wellness-cell/",
    "https://www.facebook.com/NLUTripura?mibextid=ZbWKwL",
    "https://www.flyingstars.co/",
@@ -4755,7 +4756,8 @@
    "ok": true
   },
   "DSNLU Visakhapatnam": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error timed out>"
   },
   "TNNLU Tiruchirappalli": {
    "ok": true
