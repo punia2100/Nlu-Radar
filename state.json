@@ -4760,8 +4760,7 @@
    "ok": true
   },
   "DSNLU Visakhapatnam": {
-   "ok": false,
-   "err": "<urlopen error timed out>"
+   "ok": true
   },
   "TNNLU Tiruchirappalli": {
    "ok": true
