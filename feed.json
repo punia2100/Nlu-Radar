@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-29T11:27:40+00:00",
+  "nlu": "NUSRL Ranchi",
+  "title": "Academic Calendar - 2027",
+  "url": "https://nusrlranchi.ac.in/wp-content/uploads/2026/12/2027-calendar-.pdf",
+  "hot": false
+ },
+ {
   "t": "2026-12-29T09:39:08+00:00",
   "nlu": "CNLU Patna",
   "title": "Notice for SAP Students",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Volume-IV",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=59",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Archives",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=30",
   "hot": false
  }
 ]
