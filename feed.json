@@ -1,5 +1,26 @@
 [
  {
+  "t": "2026-12-29T09:39:08+00:00",
+  "nlu": "CNLU Patna",
+  "title": "Notice for SAP Students",
+  "url": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Notice-for-SAP-Students.pdf",
+  "hot": false
+ },
+ {
+  "t": "2026-12-29T09:39:08+00:00",
+  "nlu": "CNLU Patna",
+  "title": "Notice for Surprise Test Examination, January 2027",
+  "url": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Notice-for-Surprise-Test-Examination-January-2027.pdf",
+  "hot": false
+ },
+ {
+  "t": "2026-12-29T09:39:08+00:00",
+  "nlu": "CNLU Patna",
+  "title": "Schedule for Surprise Test Examination, January 2027 – 3 Year LL.B. (Hons.)",
+  "url": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Surprise-Test-Examination-Schedule-3-Year-LL.B.-Hons.pdf",
+  "hot": false
+ },
+ {
   "t": "2026-12-28T12:47:17+00:00",
   "nlu": "NLU Tripura",
   "title": "extension-of-last-date-tender.pdf",
@@ -2076,27 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Archives",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=30",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "HPNLU Journal of Tax Law",
-  "url": "https://www.hpnlu.ac.in/journal-level-2.aspx?ref-id=26",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-I",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=28",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-II",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=39",
   "hot": false
  }
 ]
