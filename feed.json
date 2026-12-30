@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-30T19:25:12+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "Samanjasya ODR",
+  "url": "https://brochure.samanjasya.com/",
+  "hot": false
+ },
+ {
   "t": "2026-12-30T18:25:11+00:00",
   "nlu": "NLU Delhi (AILET)",
   "title": "View on Facebook",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "HPNLU Law Journal",
   "url": "https://www.hpnlu.ac.in/journal-level-2.aspx?ref-id=3",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-V",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=58",
   "hot": false
  }
 ]
