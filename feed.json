@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-30T06:33:35+00:00",
+  "nlu": "NLU Jodhpur",
+  "title": "Hon’ble Vice Chancellor Appointed as Member of Mediation Council of India",
+  "url": "https://www.nlujodhpur.ac.in/news/578",
+  "hot": false
+ },
+ {
   "t": "2026-12-30T05:39:19+00:00",
   "nlu": "DBRANLU Sonipat",
   "title": "2026 January-June, Volume 1, Issue 1 PDF",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Volume-II",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=38",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-III",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=50",
   "hot": false
  }
 ]
