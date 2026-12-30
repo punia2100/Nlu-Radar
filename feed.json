@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-30T12:27:46+00:00",
+  "nlu": "NLSIU Bengaluru",
+  "title": "https://www.nls.ac.in/news-events/convening-of-the-first-cohort-of-the-nlsiu-litigation-fellowship-programme/",
+  "url": "https://www.nls.ac.in/news-events/convening-of-the-first-cohort-of-the-nlsiu-litigation-fellowship-programme/",
+  "hot": false
+ },
+ {
   "t": "2026-12-30T11:46:06+00:00",
   "nlu": "NLSIU Bengaluru",
   "title": "Public Self Disclosure – HEIs",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Volume-III (2022)",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=40",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-II (2021)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=21",
   "hot": false
  }
 ]
