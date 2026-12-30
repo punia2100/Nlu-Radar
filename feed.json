@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-30T05:39:19+00:00",
+  "nlu": "DBRANLU Sonipat",
+  "title": "2026 January-June, Volume 1, Issue 1 PDF",
+  "url": "https://www.dbranlu.ac.in/pdf/newsletter/dbranlu-newsletter-2026-january-june-volume-1-issue-1.pdf",
+  "hot": false
+ },
+ {
   "t": "2026-12-29T11:27:40+00:00",
   "nlu": "NUSRL Ranchi",
   "title": "Academic Calendar - 2027",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Volume-III",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=50",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-IV",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=59",
   "hot": false
  }
 ]
