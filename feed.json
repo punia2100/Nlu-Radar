@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-30T16:17:23+00:00",
+  "nlu": "MNLU Mumbai",
+  "title": "Apply Now",
+  "url": "https://imlindia.com/executive-certificate-program-in-dpdp-act-healthcare-governance/class=",
+  "hot": false
+ },
+ {
   "t": "2026-12-30T12:27:46+00:00",
   "nlu": "NLSIU Bengaluru",
   "title": "https://www.nls.ac.in/news-events/convening-of-the-first-cohort-of-the-nlsiu-litigation-fellowship-programme/",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Volume-IV (2023)",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=44",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-III (2022)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=40",
   "hot": false
  }
 ]
