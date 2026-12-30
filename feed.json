@@ -1,5 +1,19 @@
 [
  {
+  "t": "2026-12-30T11:46:06+00:00",
+  "nlu": "NLSIU Bengaluru",
+  "title": "Public Self Disclosure – HEIs",
+  "url": "https://www.nls.ac.in/wp-content/uploads/2026/12/Public-Self-disclosure-by-Higher-Education-Institutions.xlsx-Sheet1.pdf",
+  "hot": false
+ },
+ {
+  "t": "2026-12-30T11:46:06+00:00",
+  "nlu": "NLSIU Bengaluru",
+  "title": "https://www.nls.ac.in/news-events/centre-for-child-and-the-law-submits-recommendations-to-strengthen-rajasthan-food-security-rules-under-nfsa/",
+  "url": "https://www.nls.ac.in/news-events/centre-for-child-and-the-law-submits-recommendations-to-strengthen-rajasthan-food-security-rules-under-nfsa/",
+  "hot": false
+ },
+ {
   "t": "2026-12-30T11:04:49+00:00",
   "nlu": "NLSIU Bengaluru",
   "title": "RTI",
@@ -2083,20 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Volume-II (2021)",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=21",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-I (2020)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=15",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "HPNLU Journal of Law, Business & Economics",
-  "url": "https://www.hpnlu.ac.in/journal-level-2.aspx?ref-id=25",
   "hot": false
  }
 ]
