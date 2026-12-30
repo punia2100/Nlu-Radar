@@ -4736,12 +4736,10 @@
    "ok": true
   },
   "NLU Jodhpur": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "HNLU Raipur": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "GNLU Gandhinagar and Silvassa": {
    "ok": true
@@ -4767,7 +4765,8 @@
    "ok": true
   },
   "NLUJA Assam": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error [Errno 104] Connection reset by peer>"
   },
   "DSNLU Visakhapatnam": {
    "ok": true
@@ -4797,8 +4796,7 @@
    "ok": true
   },
   "RPNLU Prayagraj": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "IIULER Goa": {
    "ok": false,
