@@ -1,5 +1,61 @@
 [
  {
+  "t": "2026-12-30T18:25:11+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "View on Facebook",
+  "url": "https://www.facebook.com/41057109035_1732346635352023",
+  "hot": false
+ },
+ {
+  "t": "2026-12-30T18:25:11+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "41057109035_1732346635352023",
+  "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1732346635352023",
+  "hot": false
+ },
+ {
+  "t": "2026-12-30T18:25:11+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "41057109035_1732346635352023",
+  "url": "https://twitter.com/intent/tweet?text=https://www.facebook.com/41057109035_1732346635352023",
+  "hot": false
+ },
+ {
+  "t": "2026-12-30T18:25:11+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "41057109035_1732346635352023",
+  "url": "https://www.linkedin.com/shareArticle?mini=true&url=https://www.facebook.com/41057109035_1732346635352023",
+  "hot": false
+ },
+ {
+  "t": "2026-12-30T18:25:11+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "View on Facebook",
+  "url": "https://www.facebook.com/41057109035_1732326528687367",
+  "hot": false
+ },
+ {
+  "t": "2026-12-30T18:25:11+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "41057109035_1732326528687367",
+  "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1732326528687367",
+  "hot": false
+ },
+ {
+  "t": "2026-12-30T18:25:11+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "41057109035_1732326528687367",
+  "url": "https://twitter.com/intent/tweet?text=https://www.facebook.com/41057109035_1732326528687367",
+  "hot": false
+ },
+ {
+  "t": "2026-12-30T18:25:11+00:00",
+  "nlu": "NLU Delhi (AILET)",
+  "title": "41057109035_1732326528687367",
+  "url": "https://www.linkedin.com/shareArticle?mini=true&url=https://www.facebook.com/41057109035_1732326528687367",
+  "hot": false
+ },
+ {
   "t": "2026-12-30T16:17:23+00:00",
   "nlu": "MNLU Mumbai",
   "title": "Apply Now",
@@ -2041,62 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "Volume-V",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=58",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-IV",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=45",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-III",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=24",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-II",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=14",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-I",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=9",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "HPNLU Journal of Environment & Disaster Management",
-  "url": "https://www.hpnlu.ac.in/journal-level-2.aspx?ref-id=13",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-VI (2025)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=68",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-V (2024)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=56",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-IV (2023)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=44",
   "hot": false
  }
 ]

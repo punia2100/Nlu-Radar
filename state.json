@@ -4341,6 +4341,8 @@
    "https://twitter.com/intent/tweet?text=https://www.facebook.com/41057109035_1726898589230161",
    "https://twitter.com/intent/tweet?text=https://www.facebook.com/41057109035_1726976335889053",
    "https://twitter.com/intent/tweet?text=https://www.facebook.com/41057109035_1727984299121590",
+   "https://twitter.com/intent/tweet?text=https://www.facebook.com/41057109035_1732326528687367",
+   "https://twitter.com/intent/tweet?text=https://www.facebook.com/41057109035_1732346635352023",
    "https://www.cllra.com/journal-articles",
    "https://www.facebook.com/41057109035_1717501373503216",
    "https://www.facebook.com/41057109035_1717522333501120",
@@ -4357,6 +4359,8 @@
    "https://www.facebook.com/41057109035_1726898589230161",
    "https://www.facebook.com/41057109035_1726976335889053",
    "https://www.facebook.com/41057109035_1727984299121590",
+   "https://www.facebook.com/41057109035_1732326528687367",
+   "https://www.facebook.com/41057109035_1732346635352023",
    "https://www.facebook.com/nludelhi",
    "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1717501373503216",
    "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1717522333501120",
@@ -4373,6 +4377,8 @@
    "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1726898589230161",
    "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1726976335889053",
    "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1727984299121590",
+   "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1732326528687367",
+   "https://www.facebook.com/sharer/sharer.php?u=https://www.facebook.com/41057109035_1732346635352023",
    "https://www.instagram.com/nludofficial/",
    "https://www.instagram.com/p/Dd-GkqYkwCX/",
    "https://www.instagram.com/p/Dd1RWXjk5lD/",
@@ -4490,6 +4496,8 @@
    "https://www.linkedin.com/shareArticle?mini=true&url=https://www.facebook.com/41057109035_1726898589230161",
    "https://www.linkedin.com/shareArticle?mini=true&url=https://www.facebook.com/41057109035_1726976335889053",
    "https://www.linkedin.com/shareArticle?mini=true&url=https://www.facebook.com/41057109035_1727984299121590",
+   "https://www.linkedin.com/shareArticle?mini=true&url=https://www.facebook.com/41057109035_1732326528687367",
+   "https://www.linkedin.com/shareArticle?mini=true&url=https://www.facebook.com/41057109035_1732346635352023",
    "https://www.youtube.com/@NLUNewDelhi",
    "https://www.youtube.com/watch?v=0reyztrcLr4&list=PLXGM2kye3jJO5AJ_X7-MAyzI2beBF5rlM&index=5",
    "https://www.youtube.com/watch?v=1hn2uq-BbHo&list=PLXGM2kye3jJO5AJ_X7-MAyzI2beBF5rlM&index=6",
@@ -4765,8 +4773,7 @@
    "ok": true
   },
   "NLUJA Assam": {
-   "ok": false,
-   "err": "<urlopen error [Errno 104] Connection reset by peer>"
+   "ok": true
   },
   "DSNLU Visakhapatnam": {
    "ok": true
