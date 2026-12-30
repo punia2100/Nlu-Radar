@@ -1,5 +1,19 @@
 [
  {
+  "t": "2026-12-30T11:04:49+00:00",
+  "nlu": "NLSIU Bengaluru",
+  "title": "RTI",
+  "url": "https://www.nls.ac.in/about/right-to-information/",
+  "hot": false
+ },
+ {
+  "t": "2026-12-30T11:04:49+00:00",
+  "nlu": "NLUJA Assam",
+  "title": "click here for details",
+  "url": "https://www.nluassam.ac.in/docs/tender_niq/2026/SNIQ for Liveries.pdf",
+  "hot": false
+ },
+ {
   "t": "2026-12-30T06:33:35+00:00",
   "nlu": "NLU Jodhpur",
   "title": "Hon’ble Vice Chancellor Appointed as Member of Mediation Council of India",
@@ -2083,20 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "HPNLU Journal of Law, Business & Economics",
   "url": "https://www.hpnlu.ac.in/journal-level-2.aspx?ref-id=25",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-I",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=27",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "Volume-II",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=38",
   "hot": false
  }
 ]
