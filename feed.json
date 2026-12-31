@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-31T10:27:55+00:00",
+  "nlu": "NLU Jodhpur",
+  "title": "Book Publications",
+  "url": "https://booksnlujodhpur.in/",
+  "hot": false
+ },
+ {
   "t": "2026-12-31T08:38:11+00:00",
   "nlu": "HPNLU Shimla",
   "title": "ADMISSION NOTICE FOR THE PH.D. PROGRAMME IN VARIOUS DISCIPLINES (ACADEMIC SESSION 2026–27)",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "SLR Volume-VI (2023-24)",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=43",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "SLR Volume-VII (2024-25)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=47",
   "hot": false
  }
 ]

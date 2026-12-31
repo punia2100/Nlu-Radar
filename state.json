@@ -527,6 +527,7 @@
    "http://www.nlujodhpur.ac.in/",
    "http://www.nlujodhpur.ac.in/vcmessage",
    "https://accounts.google.com/AccountChooser/signinchooser?hd=nlujodhpur.ac.in&continue=https%3A%2F%2Fmail.google.com%2Fmail%2F&osid=1&service=mail&ss=1&ltmpl=default&theme=glif&flowName=GlifWebSignIn&flowEntry=AccountChooser",
+   "https://booksnlujodhpur.in/",
    "https://consortiumofnlus.ac.in/",
    "https://nlujodhpur.ac.in/center",
    "https://nlujodhpur.ac.in/committee",
@@ -4746,12 +4747,10 @@
    "ok": true
   },
   "NLU Jodhpur": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "HNLU Raipur": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "GNLU Gandhinagar and Silvassa": {
    "ok": true
@@ -4786,8 +4785,7 @@
    "ok": true
   },
   "MNLU Mumbai": {
-   "ok": false,
-   "err": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true
   },
   "MNLU Nagpur": {
    "ok": true
@@ -4799,8 +4797,7 @@
    "ok": true
   },
   "MPDNLU Jabalpur": {
-   "ok": false,
-   "err": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true
   },
   "DBRANLU Sonipat": {
    "ok": true
@@ -4809,8 +4806,7 @@
    "ok": true
   },
   "RPNLU Prayagraj": {
-   "ok": false,
-   "err": "no links found; page may need JavaScript"
+   "ok": true
   },
   "IIULER Goa": {
    "ok": false,
