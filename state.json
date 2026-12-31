@@ -690,6 +690,7 @@
    "https://hnlu.ac.in/?page=2",
    "https://hnlu.ac.in/academic/academic-calendar-b-a-ll-b-hons-january-june-2027/",
    "https://hnlu.ac.in/academic/academic-calendar-ll-m-program-january-june-2027/",
+   "https://hnlu.ac.in/academic/class-time-table-january-july-2027/",
    "https://hnlu.ac.in/admission-2026/",
    "https://hnlu.ac.in/archives/",
    "https://hnlu.ac.in/attendance",
@@ -4779,7 +4780,8 @@
    "ok": true
   },
   "DSNLU Visakhapatnam": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error timed out>"
   },
   "TNNLU Tiruchirappalli": {
    "ok": true
@@ -4806,7 +4808,8 @@
    "ok": true
   },
   "RPNLU Prayagraj": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error timed out>"
   },
   "IIULER Goa": {
    "ok": false,

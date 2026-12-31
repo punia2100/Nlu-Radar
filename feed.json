@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-31T12:51:03+00:00",
+  "nlu": "HNLU Raipur",
+  "title": "Class Time-Table January-June 2027",
+  "url": "https://hnlu.ac.in/academic/class-time-table-january-july-2027/",
+  "hot": false
+ },
+ {
   "t": "2026-12-31T10:27:55+00:00",
   "nlu": "NLU Jodhpur",
   "title": "Book Publications",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "SLR Volume-V (2022)",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=22",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "SLR Volume-VI (2023-24)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=43",
   "hot": false
  }
 ]
