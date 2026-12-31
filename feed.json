@@ -1,5 +1,12 @@
 [
  {
+  "t": "2026-12-31T08:38:11+00:00",
+  "nlu": "HPNLU Shimla",
+  "title": "ADMISSION NOTICE FOR THE PH.D. PROGRAMME IN VARIOUS DISCIPLINES (ACADEMIC SESSION 2026–27)",
+  "url": "https://www.hpnlu.ac.in/PDF/01ca7571-9f6e-4047-a015-005c880f19cf.pdf",
+  "hot": true
+ },
+ {
   "t": "2026-12-30T19:25:12+00:00",
   "nlu": "NLU Delhi (AILET)",
   "title": "Samanjasya ODR",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "SLR Volume-VII (2024-25)",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=47",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "HPNLU Law Journal",
-  "url": "https://www.hpnlu.ac.in/journal-level-2.aspx?ref-id=3",
   "hot": false
  }
 ]
