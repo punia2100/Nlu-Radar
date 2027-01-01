@@ -1,5 +1,26 @@
 [
  {
+  "t": "2027-01-01T05:53:54+00:00",
+  "nlu": "NLSIU Bengaluru",
+  "title": "https://www.nls.ac.in/news-events/faculty-seminar-civilizing-disobedience-satyagraha-becomes-mass-politics-by-prof-karuna-mantena/",
+  "url": "https://www.nls.ac.in/news-events/faculty-seminar-civilizing-disobedience-satyagraha-becomes-mass-politics-by-prof-karuna-mantena/",
+  "hot": false
+ },
+ {
+  "t": "2027-01-01T05:53:54+00:00",
+  "nlu": "NLSIU Bengaluru",
+  "title": "https://www.nls.ac.in/news-events/public-lecture-destination-based-taxation-of-business-income/",
+  "url": "https://www.nls.ac.in/news-events/public-lecture-destination-based-taxation-of-business-income/",
+  "hot": false
+ },
+ {
+  "t": "2027-01-01T05:53:54+00:00",
+  "nlu": "NLSIU Bengaluru",
+  "title": "https://www.nls.ac.in/news-events/book-talk-india-at-the-limits-by-dr-atreyee-majumder/",
+  "url": "https://www.nls.ac.in/news-events/book-talk-india-at-the-limits-by-dr-atreyee-majumder/",
+  "hot": false
+ },
+ {
   "t": "2026-12-31T12:51:03+00:00",
   "nlu": "HNLU Raipur",
   "title": "Class Time-Table January-June 2027",
@@ -2076,27 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "SLR Volume-II (2019)",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=11",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "SLR Volume-III (2020)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=12",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "SLR Volume-IV (2021)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=18",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "SLR Volume-V (2022)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=22",
   "hot": false
  }
 ]
