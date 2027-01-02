@@ -4784,8 +4784,7 @@
    "ok": true
   },
   "DSNLU Visakhapatnam": {
-   "ok": false,
-   "err": "<urlopen error timed out>"
+   "ok": true
   },
   "TNNLU Tiruchirappalli": {
    "ok": true
@@ -4794,7 +4793,8 @@
    "ok": true
   },
   "MNLU Nagpur": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "MNLU Chh. Sambhajinagar": {
    "ok": true
