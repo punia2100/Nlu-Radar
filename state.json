@@ -4792,7 +4792,8 @@
    "ok": true
   },
   "MNLU Nagpur": {
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "MNLU Chh. Sambhajinagar": {
    "ok": true
