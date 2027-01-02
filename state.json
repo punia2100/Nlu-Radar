@@ -3289,6 +3289,7 @@
    "https://www.hpnlu.ac.in/PDF/a0f825f8-6576-45b9-a0e5-daa2df2aaaf4.pdf",
    "https://www.hpnlu.ac.in/PDF/b3d82905-24e5-42e2-aa63-77d654424636.pdf",
    "https://www.hpnlu.ac.in/PDF/b764c4cc-27f9-4c14-a42f-7b6390341b57.pdf",
+   "https://www.hpnlu.ac.in/PDF/fc0f096b-7a41-4eb9-9c3f-3001d8974ee5.pdf",
    "https://www.hpnlu.ac.in/achievement-detail.aspx?ref_id=5401",
    "https://www.hpnlu.ac.in/achievement-detail.aspx?ref_id=5443",
    "https://www.hpnlu.ac.in/achievement-detail.aspx?ref_id=5452",
@@ -4751,10 +4752,12 @@
    "ok": true
   },
   "NLU Jodhpur": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "HNLU Raipur": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "GNLU Gandhinagar and Silvassa": {
    "ok": true
@@ -4810,7 +4813,8 @@
    "ok": true
   },
   "RPNLU Prayagraj": {
-   "ok": true
+   "ok": false,
+   "err": "no links found; page may need JavaScript"
   },
   "IIULER Goa": {
    "ok": false,

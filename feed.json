@@ -1,5 +1,12 @@
 [
  {
+  "t": "2027-01-02T04:17:36+00:00",
+  "nlu": "HPNLU Shimla",
+  "title": "View Detail",
+  "url": "https://www.hpnlu.ac.in/PDF/fc0f096b-7a41-4eb9-9c3f-3001d8974ee5.pdf",
+  "hot": false
+ },
+ {
   "t": "2027-01-01T05:53:54+00:00",
   "nlu": "NLSIU Bengaluru",
   "title": "https://www.nls.ac.in/news-events/faculty-seminar-civilizing-disobedience-satyagraha-becomes-mass-politics-by-prof-karuna-mantena/",
@@ -2090,13 +2097,6 @@
   "nlu": "HPNLU Shimla",
   "title": "SLR Volume-I (2018)",
   "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=8",
-  "hot": false
- },
- {
-  "t": "2026-12-20T05:49:45+00:00",
-  "nlu": "HPNLU Shimla",
-  "title": "SLR Volume-II (2019)",
-  "url": "https://www.hpnlu.ac.in/journal-level-3.aspx?ref-id=11",
   "hot": false
  }
 ]
